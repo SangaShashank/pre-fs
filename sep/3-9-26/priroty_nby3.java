@@ -41,7 +41,8 @@ public class priroty_nby3{
         return result;
     }
     public static ArrayList<Integer> app_2(int arr[], int n){
-        int candidate1 = Integer.MIN_VALUE, candidate2 = Integer.MIN_VALUE+1, count1 = 0, count2 = 0;
+        int candidate1 = Integer.MIN_VALUE, candidate2 = Integer.MIN_VALUE+1, 
+        count1 = 0, count2 = 0;
         for(int i=0;i<n;i++){
             int x = arr[i];
             if(x == candidate1) count1++;
