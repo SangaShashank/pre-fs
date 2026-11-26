@@ -20,6 +20,8 @@ Input :
 0 0 0
 Output : 0
 */
+// chala optimize cheeyali , galiz ga rasinam 
+
 import java.util.*;
 public class MinProductSubset{
     public static void main(String args[]){
